@@ -139,3 +139,9 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+# Local runtime / tooling
+node
+npm
+sportz@1.0.0
+apminsightdata/
+apminsightnode.json
